@@ -4,7 +4,7 @@
 
 | Español | English |
 | :---: | :---: |
-| [<img src="covers/es.jpg" width="190" alt="Pruebas de software con IA">](https://a.co/d/0dANMM9P) | [<img src="covers/en.jpg" width="190" alt="Software Testing with AI">](https://a.co/d/00R8IcPL) |
+| [<img src="covers/es.png" width="190" alt="Pruebas de software con IA">](https://a.co/d/0dANMM9P) | [<img src="covers/en.png" width="190" alt="Software Testing with AI">](https://a.co/d/00R8IcPL) |
 | [Comprar en Amazon](https://a.co/d/0dANMM9P) | [Buy on Amazon](https://a.co/d/00R8IcPL) |
 
 ## Español
