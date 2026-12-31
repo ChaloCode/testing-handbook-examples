@@ -2,6 +2,11 @@
 
 [Español](#español) · [English](#english) · [Agentes / Agents](#agentes--agents) · [Ejemplos / Examples](#ejemplos--examples)
 
+| Español | English |
+| :---: | :---: |
+| [<img src="covers/es.jpg" width="190" alt="Pruebas de software con IA">](https://a.co/d/0dANMM9P) | [<img src="covers/en.jpg" width="190" alt="Software Testing with AI">](https://a.co/d/00R8IcPL) |
+| [Comprar en Amazon](https://a.co/d/0dANMM9P) | [Buy on Amazon](https://a.co/d/00R8IcPL) |
+
 ## Español
 
 Este repositorio acompaña al libro *Pruebas de software con IA*. Reúne **11 agentes de IA** en español y cinco ejemplos ejecutables en Python, JavaScript y Java. Cada agente es un bloque de instrucciones que se puede copiar en un asistente de IA. También se pueden ejecutar los ejemplos sin asistente.
@@ -20,7 +25,7 @@ Usar datos ficticios y limitar los permisos del asistente a la copia de práctic
 
 ## English
 
-This companion repository for *Pruebas de software con IA* contains **11 AI agents** and five runnable examples in Python, JavaScript, and Java. Each agent is a set of instructions in Spanish that can be pasted into an AI assistant. The examples also run without an assistant.
+This companion repository for *Software Testing with AI* contains **11 AI agents** and five runnable examples in Python, JavaScript, and Java. Each agent is a set of instructions in Spanish that can be pasted into an AI assistant. The examples also run without an assistant.
 
 ### First exercise
 
